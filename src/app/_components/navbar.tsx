@@ -62,13 +62,14 @@ const HeaderNav = () => {
         />
       </NavbarBrand>
       <NavbarToggle className="lg:hidden" />
+      {/*
       <NavbarCollapse>
         <NavbarLink href="/">Inici</NavbarLink>
         <NavbarLink href="/que-es-lafi">Qué es l'AFI?</NavbarLink>
         {/* <NavbarLink href="/que-es-lafi/organigrama">Organigrama</NavbarLink> */}
         {/*  <NavbarLink href="/comissions">Comissions</NavbarLink> */}
         {/* <NavbarLink href="/newsletters">Newsletters</NavbarLink> */}
-        {/* <NavbarLink href="/agenda">Agenda</NavbarLink> */}
+        {/* <NavbarLink href="/agenda">Agenda</NavbarLink>
         <NavbarLink href="/actes">Actes</NavbarLink>
         <NavbarLink href="/estatut">Estatut</NavbarLink>
         <NavbarLink href="https://agora.xtec.cat/ceip-gerbert-d-orlhac/">
@@ -78,6 +79,7 @@ const HeaderNav = () => {
           Paidos
         </NavbarLink>
       </NavbarCollapse>
+      */}
     </Navbar>
   );
 };
